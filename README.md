@@ -1,5 +1,9 @@
 # AwayJS Scene
 
+> [!WARNING]
+> **This repo is deprecated and archived.** AfterSWF is now developed in the
+> [afterswf/afterswf](https://github.com/afterswf/afterswf) monorepo. This fork is now [`packages/scene`](https://github.com/afterswf/afterswf/tree/main/packages/scene) there, with this repo's full history. To play Flash content, use [`@afterswf/afterswf`](https://github.com/afterswf/afterswf#readme).
+
 This is [Mesmotronic](https://mesmotronic.com)'s fork of [awayjs/scene](https://github.com/awayjs/scene) for
 [AfterSWF](https://github.com/afterswf/embed), published as [`@afterswf/scene`](https://www.npmjs.com/package/@afterswf/scene).
 Its fixes are listed in [AfterSWF's README](https://github.com/afterswf/embed#more-advanced-as3-content).
